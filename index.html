@@ -129,6 +129,15 @@
     touch-action: manipulation;
   }
   .go-btn:active{ transform: translate(3px,3px); box-shadow:1px 1px 0 var(--blue); }
+  .app-btn{
+    display:inline-block; text-decoration:none;
+    font-family:'Zen Kaku Gothic New', sans-serif; font-weight:900; font-size:13px;
+    background:var(--blue); color:#fff; padding:12px 22px;
+    box-shadow:3px 3px 0 var(--ink); margin-top:10px;
+  }
+  .app-btn:active{ transform: translate(2px,2px); box-shadow:1px 1px 0 var(--ink); }
+  .app-note{ font-size:11px; color:var(--ink-soft); margin-top:6px; }
+  .howto .app-links a{ color:var(--blue); }
 
   /* PLAY */
   #play{ gap:16px; }
@@ -333,6 +342,8 @@
       </div>
 
       <button class="retry-btn" onclick="resetToStart()">RETRY</button>
+      <a class="app-btn" href="https://apps.apple.com/jp/app/id6840264027" target="_blank" rel="noopener">アプリ版でランキングに挑戦（iPhone）</a>
+      <div class="app-note">アプリ版は名前つきランキングに参加できます。Android版は近日公開。</div>
     </div>
 
     <footer>LOCAL BEST · ON-DEVICE ONLY</footer>
@@ -375,6 +386,17 @@
     <dt>推奨ブラウザはありますか？</dt>
     <dd>Chrome、Safari、Edge、Firefox の最新版を推奨します。いずれも最新版であれば特別な設定は不要ですが、効果音を鳴らすには端末の消音（マナーモード）を解除してください。</dd>
   </dl>
+</section>
+
+<section class="howto">
+  <h2>アプリ版</h2>
+  <p class="app-links">
+    SNAP CHECKはスマートフォンアプリでも遊べます。アプリ版では、ニックネームと年代つきのオンラインランキングに参加できます。<br>
+    <a href="https://apps.apple.com/jp/app/id6840264027" target="_blank" rel="noopener">App Storeで見る（iPhone）</a>　／　Android版は近日公開
+  </p>
+  <p class="app-links">
+    提供：Emmuse株式会社　<a href="https://emmuse.jp/?pagename=snapcheck" target="_blank" rel="noopener">サポート</a>　<a href="https://emmuse.jp/?pagename=snapcheck/privacy" target="_blank" rel="noopener">プライバシーポリシー（アプリ版）</a>
+  </p>
 </section>
 
 <script>
